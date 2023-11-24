@@ -16,12 +16,11 @@ O projeto está estruturado da seguinte forma:
 - servicos.py: TODO
 - veiculos.py: TODO
 
-- /docs: Pasta contendo a documentação adicional.
-
 ### /resources
-- database.db: Arquivo da base de dados SQLite.
+- OFICINA.db: Arquivo da base de dados SQLite.
 
 ### /docs
+- Contém a documentação.
 
 ### README.md
 - Documentação principal do projeto.
@@ -42,6 +41,8 @@ O programa utiliza as seguintes tabelas na base de dados SQLite:
 1. SERVICO: Detalha os diferentes tipos de serviços oferecidos pela oficina.
 1. VEICULO: Armazena dados dos veículos dos clientes.
 1. ORDEM_REPARACAO: Registra as ordens de reparação associadas aos serviços realizados.
+
+TODO: INSERIR IMAGEM ERD
 
 ## Guia de Utilização
 
