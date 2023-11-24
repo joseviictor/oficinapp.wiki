@@ -7,7 +7,7 @@ Este programa foi desenvolvido com o objetivo de gerir o processo de faturação
 
 ### Requisitos
 - Python 9.12 instalado.
-- Módulos necessários estão listados no arquivo requirements.txt.
+- Módulos necessários estão listados no arquivo requirements.txt (instalá-los através do terminal: pip -r requirements.txt)
 - Banco de dados SQLite (database.db) está configurado e acessível.
 
 ### Execução
