@@ -61,7 +61,7 @@ TODO: INSERIR IMAGEM ERD
 Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou pull requests.
 
 ## Autores
-Este projeto foi desenvolvido por [Seu Nome/Apelido] e é mantido por [Nome/Apelido] e colaboradores.
+Este projeto foi desenvolvido por José Victor Santos, Marco Figueira e Rodrigo Pimenta e é mantido pelos mesmos e por colaboradores.
 
 ## Licença
 Este projeto está sob a licença [inserir tipo de licença]. Consulte o arquivo LICENSE.md para mais detalhes.
