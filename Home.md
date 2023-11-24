@@ -1,15 +1,36 @@
 # Programa de Faturação para Oficina Mecânica em Python
 
 ## Descrição
-Este programa em Python 9.12 foi desenvolvido para gerenciar o processo de faturamento de serviços em oficinas mecânicas. Utiliza uma base de dados SQLite para armazenar informações sobre clientes, faturas, materiais, serviços, veículos e ordens de reparação.
+Este programa foi desenvolvido com o objetivo de gerir o processo de faturação de serviços em oficinas mecânicas. Utiliza uma base de dados SQLite para armazenar informações sobre clientes, faturas, materiais, serviços, veículos e ordens de reparação.
 
 ## Estrutura do Projeto
 O projeto está estruturado da seguinte forma:
 
-- main.py: Contém a lógica principal do programa.
-- database.db: Arquivo da base de dados SQLite.
-- README.md: Documentação principal do projeto.
+### /src
+- main.py: contém a lógica principal do programa.
+- bd.py: TODO
+- clientes.py: TODO
+- faturas.py: TODO
+- io_terminal.py: TODO
+- ordens_reparacao.py: TODO
+- servicos.py: TODO
+- veiculos.py: TODO
+
 - /docs: Pasta contendo a documentação adicional.
+
+### /resources
+- database.db: Arquivo da base de dados SQLite.
+
+### /docs
+
+### README.md
+- Documentação principal do projeto.
+
+### requirements.txt
+- TODO
+
+### .gitignore
+- TODO
 
 ## Tabelas da Base de Dados
 
