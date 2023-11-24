@@ -1,1 +1,45 @@
-Welcome to the oficinapp wiki!
+# Programa de Faturação para Oficina Mecânica em Python
+
+## Descrição
+Este programa em Python 9.12 foi desenvolvido para gerenciar o processo de faturamento de serviços em oficinas mecânicas. Utiliza uma base de dados SQLite para armazenar informações sobre clientes, faturas, materiais, serviços, veículos e ordens de reparação.
+
+## Estrutura do Projeto
+O projeto está estruturado da seguinte forma:
+
+main.py: Contém a lógica principal do programa.
+database.db: Arquivo da base de dados SQLite.
+README.md: Documentação principal do projeto.
+/docs: Pasta contendo a documentação adicional.
+
+## Tabelas da Base de Dados
+
+O programa utiliza as seguintes tabelas na base de dados SQLite:
+
+CLIENTE: Armazena informações sobre os clientes da oficina.
+FATURA: Contém dados relacionados às faturas geradas para os serviços.
+MATERIAL: Registra informações sobre os materiais utilizados nos serviços.
+SERVICO: Detalha os diferentes tipos de serviços oferecidos pela oficina.
+VEICULO: Armazena dados dos veículos dos clientes.
+ORDEM_REPARACAO: Registra as ordens de reparação associadas aos serviços realizados.
+
+## Guia de Utilização
+
+### Requisitos
+Python 9.12 instalado.
+Módulos necessários estão listados no arquivo requirements.txt.
+Banco de dados SQLite (database.db) está configurado e acessível.
+
+### Execução
+Clone o repositório para sua máquina local.
+Certifique-se de ter instalado os requisitos especificados.
+Execute o programa usando o comando: python main.py.
+Siga as instruções fornecidas no terminal para interagir com o programa.
+
+## Contribuições
+Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou pull requests.
+
+## Autores
+Este projeto foi desenvolvido por [Seu Nome/Apelido] e é mantido por [Nome/Apelido] e colaboradores.
+
+## Licença
+Este projeto está sob a licença [inserir tipo de licença]. Consulte o arquivo LICENSE.md para mais detalhes.
