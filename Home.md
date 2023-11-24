@@ -25,15 +25,15 @@ O programa utiliza as seguintes tabelas na base de dados SQLite:
 ## Guia de Utilização
 
 ### Requisitos
-Python 9.12 instalado.
-Módulos necessários estão listados no arquivo requirements.txt.
-Banco de dados SQLite (database.db) está configurado e acessível.
+- Python 9.12 instalado.
+- Módulos necessários estão listados no arquivo requirements.txt.
+- Banco de dados SQLite (database.db) está configurado e acessível.
 
 ### Execução
-Clone o repositório para sua máquina local.
-Certifique-se de ter instalado os requisitos especificados.
-Execute o programa usando o comando: python main.py.
-Siga as instruções fornecidas no terminal para interagir com o programa.
+1. Clone o repositório para sua máquina local.
+1. Certifique-se de ter instalado os requisitos especificados.
+1. Execute o programa usando o comando: python main.py.
+1. Siga as instruções fornecidas no terminal para interagir com o programa.
 
 ## Contribuições
 Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou pull requests.
