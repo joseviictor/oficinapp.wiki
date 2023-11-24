@@ -6,10 +6,10 @@ Este programa em Python 9.12 foi desenvolvido para gerenciar o processo de fatur
 ## Estrutura do Projeto
 O projeto está estruturado da seguinte forma:
 
-main.py: Contém a lógica principal do programa.
-database.db: Arquivo da base de dados SQLite.
-README.md: Documentação principal do projeto.
-/docs: Pasta contendo a documentação adicional.
+- main.py: Contém a lógica principal do programa.
+- database.db: Arquivo da base de dados SQLite.
+- README.md: Documentação principal do projeto.
+- /docs: Pasta contendo a documentação adicional.
 
 ## Tabelas da Base de Dados
 
