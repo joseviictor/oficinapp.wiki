@@ -8,13 +8,13 @@ O projeto está estruturado da seguinte forma:
 
 ### /src
 - main.py: contém a lógica principal do programa.
-- bd.py: TODO
-- clientes.py: TODO
-- faturas.py: TODO
-- io_terminal.py: TODO
-- ordens_reparacao.py: TODO
-- servicos.py: TODO
-- veiculos.py: TODO
+- bd.py: contém as funções para conexão e operações CRUD na BD.
+- clientes.py: contém função para inserção de novo cliente na BD.
+- faturas.py: contém função para inserção de nova fatura na BD.
+- io_terminal.py: contém funções para exibição de resultados no terminal e para interação do utilizador com a aplicação.
+- ordens_reparacao.py: contém função para inserção de nova ordem de reparação na BD.
+- servicos.py: contém função para inserção de novo serviço na BD.
+- veiculos.py: contém função para inserção de novo veículo na BD.
 
 ### /resources
 - OFICINA.db: Arquivo da base de dados SQLite.
@@ -23,13 +23,13 @@ O projeto está estruturado da seguinte forma:
 - Contém a documentação.
 
 ### README.md
-- Documentação principal do projeto.
+- Contém a descrição sumária do projeto.
 
 ### requirements.txt
-- TODO
+- Contém as bibliotecas a serem instaladas.
 
 ### .gitignore
-- TODO
+- Contém os ficheiros a serem ignorados pelo git.
 
 ## Tabelas da Base de Dados
 
@@ -41,8 +41,6 @@ O programa utiliza as seguintes tabelas na base de dados SQLite:
 1. SERVICO: Detalha os diferentes tipos de serviços oferecidos pela oficina.
 1. VEICULO: Armazena dados dos veículos dos clientes.
 1. ORDEM_REPARACAO: Registra as ordens de reparação associadas aos serviços realizados.
-
-TODO: INSERIR IMAGEM ERD
 
 ## Guia de Utilização
 
@@ -56,6 +54,7 @@ TODO: INSERIR IMAGEM ERD
 1. Certifique-se de ter instalado os requisitos especificados.
 1. Execute o programa usando o comando: python main.py.
 1. Siga as instruções fornecidas no terminal para interagir com o programa.
+1. Ao realizar alterações no código, pode gerar nova documentação automática através do sphinx (No terminal: cd docs > .\make.bat html)
 
 ## Contribuições
 Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou pull requests.
